@@ -1,7 +1,7 @@
 {
   "schema_version": "N43-PUBLIC-MARKET-OBSERVATION-v1",
-  "data_date": "2026-12-28",
-  "generated_at_taipei": "2026-12-29T07:30:18+08:00",
+  "data_date": "2026-12-29",
+  "generated_at_taipei": "2026-12-30T01:35:00+08:00",
   "display_status": "SHADOW_OK",
   "trend": "防守",
   "trend_change": "無新切換",
